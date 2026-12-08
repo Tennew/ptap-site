@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー — P.Tap</title>
+  <meta name="description" content="P.Tap における情報の取り扱い：データ収集なし・通信なし、記録は端末内のみ。">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="プライバシーポリシー — P.Tap">
+  <meta property="og:description" content="P.Tap における情報の取り扱い：データ収集なし・通信なし、記録は端末内のみ。">
+  <meta property="og:image" content="https://tennew.github.io/ptap-site/assets/icon.png">
+  <link rel="canonical" href="https://tennew.github.io/ptap-site/ja/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://tennew.github.io/ptap-site/privacy.html">
+  <link rel="alternate" hreflang="ja" href="https://tennew.github.io/ptap-site/ja/privacy.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tennew.github.io/ptap-site/zh-Hans/privacy.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tennew.github.io/ptap-site/zh-Hant/privacy.html">
+  <link rel="alternate" hreflang="ko" href="https://tennew.github.io/ptap-site/ko/privacy.html">
+  <link rel="alternate" hreflang="es" href="https://tennew.github.io/ptap-site/es/privacy.html">
+  <link rel="icon" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="../ja/index.html"><img src="../assets/icon.png" alt="" width="32" height="32">P.Tap</a>
+    <nav class="nav"><a href="../ja/index.html">ホーム</a><a href="../ja/privacy.html" aria-current="page">プライバシー</a><a href="../ja/support.html">サポート</a><a href="../ja/terms.html">利用規約</a></nav>
+    <label class="lang"><span class="sr">言語</span>
+      <select onchange="try{localStorage.setItem('ptap-lang',this.options[this.selectedIndex].lang)}catch(e){};location.href=this.value"><option value="../privacy.html" lang="en">English</option><option value="../ja/privacy.html" selected lang="ja">日本語</option><option value="../zh-Hans/privacy.html" lang="zh-Hans">简体中文</option><option value="../zh-Hant/privacy.html" lang="zh-Hant">繁體中文</option><option value="../ko/privacy.html" lang="ko">한국어</option><option value="../es/privacy.html" lang="es">Español</option></select>
+    </label>
+  </div>
+</header>
+<main class="wrap">
+<article class="doc">
+<h1>プライバシーポリシー</h1>
+<p class="updated">施行日: 2026-12-08</p>
+<p class="lead">本ポリシーは、P.Tap 開発者（以下「開発者」）が提供する P.Tap（以下「本アプリ」）が情報をどのように扱うかを、実際のソースコードと動作に基づいて説明するものです。<strong>要点：開発者はデータを一切収集しません。記録はあなた自身の端末の中だけにあります。</strong></p>
+<section><h2>1. 概要</h2><ul>
+<li>アカウント登録・ログインはありません。</li>
+<li>広告、分析、トラッキング、サードパーティ SDK はありません。</li>
+<li>本アプリはネットワーク通信を行わず、サーバーもありません。開発者があなたの記録を見ることはできません。</li>
+<li>App Store のプライバシー表示は「データの収集なし」です。</li>
+</ul></section>
+<section><h2>2. 端末に保存される情報</h2><p>保存されるのはあなたが入力した情報だけです。</p>
+<ul>
+<li><strong>生理の記録：</strong>日付、経血量、痛みの程度、メモ</li>
+<li><strong>服薬の記録：</strong>日付、服用の有無と時刻、出血、あなたが設定した休薬</li>
+<li><strong>気分と体調：</strong>その日に選んだ気分や症状</li>
+<li><strong>設定：</strong>記録の種類、平均周期・生理日数、服用方法と開始日、リマインダーの時刻とオン／オフ、言語</li>
+</ul>
+<p>これらは iPhone 上の本アプリ専用の保存領域（本アプリとそのウィジェットだけがアクセスできる App Group 内の端末内データベース）に保存されます。他のアプリからは読み取れません。</p></section>
+<section><h2>3. ウィジェットと Apple Watch</h2><p>ウィジェットは同じ端末内のデータを読み取って状態を表示し、服薬ウィジェットからは服薬を記録できます。</p>
+<p>Apple Watch アプリを使う場合、iPhone はペアリングされた Apple Watch に、服薬予定の簡単な要約（今日と今後 7 日間）を Apple の WatchConnectivity フレームワークを使ってあなたの端末間で直接送ります。Apple Watch はその要約と、まだ iPhone で確認されていないタップを保存します。生理の記録、メモ、気分のデータは Apple Watch に送られません。</p></section>
+<section><h2>4. アクセス許可</h2><p>本アプリが求める許可は<strong>通知</strong>のみで、初期設定の際に確認し、許可は任意です。通知は端末内でスケジュールされるリマインダー（服薬時刻、再通知、休薬開始日・服用再開日、生理予定日の 2 日前）にのみ使います。</p>
+<p>iOS の設定によっては、通知の文面（例：「お薬の時間です」「生理予定日が近づいています」）がロック画面や Apple Watch に表示されます。「設定」→「通知」→「P.Tap」でプレビューを非表示にしたり、通知をオフにしたりできます。</p>
+<p>ヘルスケア、位置情報、カメラ、写真、マイク、連絡先、Bluetooth、iCloud、トラッキング（App Tracking Transparency）へのアクセスは求めません。</p></section>
+<section><h2>5. 通信なし・第三者なし</h2><p>本アプリには通信を行うコードもサードパーティのライブラリも含まれていません。使用しているのは Apple のシステムフレームワーク（SwiftUI、SwiftData、WidgetKit、App Intents、UserNotifications、WatchConnectivity など）だけです。入力された情報が販売・共有されたり、広告に使われたりすることはありません。</p>
+<p>「設定」→「プライバシーとセキュリティ」→「解析および改善」で「App デベロッパと共有」をオンにしている場合、Apple から開発者に匿名のクラッシュレポートや利用統計が提供されることがあります。これは Apple とあなたの設定によるもので、本アプリの機能ではなく、記録の内容は含まれません。</p></section>
+<section><h2>6. 記録の書き出し</h2><p>「設定」→「データを書き出す（CSV）」は、タップしたときにだけ記録のテキストファイルを作成し、iOS の共有シートに渡します。送り先（「ファイル」、メール、メッセージなど）はあなたが選びます。共有したコピーは、送り先のアプリや相手が扱うことになります。</p></section>
+<section><h2>7. バックアップと機種変更</h2><p>本アプリにクラウド同期はありません。他のアプリのデータと同様に、iCloud バックアップやコンピュータへのバックアップをオンにしている場合は記録もそれに含まれ、復元されることがあります。バックアップは Apple とあなたの設定によって管理され、開発者はアクセスできません。</p></section>
+<section><h2>8. 保存期間と削除</h2><p>記録は、あなたが削除するまで端末に残ります。個別の記録を削除するほか、「設定」→「すべてのデータを削除」（元に戻せません）で全記録を削除するか、本アプリを削除すると iPhone 上のデータも削除されます。Apple Watch アプリを削除すると、Apple Watch 上のコピーも削除されます。</p></section>
+<section><h2>9. 健康に関する情報</h2><p>生理や服薬の記録は、要配慮個人情報に当たりうる健康情報です。これらはあなたの端末の外に出ないため（あなた自身が書き出した場合や、あなたのバックアップを除く）、開発者が受け取ったり、保存・処理・共有したりすることはありません。</p></section>
+<section><h2>10. お子さまについて</h2><p>本アプリは 13 歳未満（またはお住まいの国で定められた年齢未満）のお子さまを対象としていません。また、どなたからも個人データを収集しません。</p></section>
+<section><h2>11. あなたの権利</h2><p>個人情報保護法、GDPR などの法令は、データの開示・訂正・削除などの権利を定めています。開発者はあなたのデータを保有していないため、これらの権利は本アプリ内で直接行使できます。ご不明な点は下記までお問い合わせください。</p></section>
+<section><h2>12. 本ポリシーの変更</h2><p>データの扱いが変わる場合（例：iCloud 同期やヘルスケア連携を追加する場合）は、そのバージョンの公開前に本ポリシーを更新し、上記の施行日を変更します。</p></section>
+<section><h2>13. お問い合わせ</h2><p>開発者：P.Tap 開発者<br>メール：<a href="mailto:greatwork2026@gmail.com">greatwork2026@gmail.com</a></p></section>
+</article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="langs"><a href="../privacy.html" lang="en" onclick="try{localStorage.setItem('ptap-lang','en')}catch(e){}">English</a> · <a href="../ja/privacy.html" lang="ja" onclick="try{localStorage.setItem('ptap-lang','ja')}catch(e){}">日本語</a> · <a href="../zh-Hans/privacy.html" lang="zh-Hans" onclick="try{localStorage.setItem('ptap-lang','zh-Hans')}catch(e){}">简体中文</a> · <a href="../zh-Hant/privacy.html" lang="zh-Hant" onclick="try{localStorage.setItem('ptap-lang','zh-Hant')}catch(e){}">繁體中文</a> · <a href="../ko/privacy.html" lang="ko" onclick="try{localStorage.setItem('ptap-lang','ko')}catch(e){}">한국어</a> · <a href="../es/privacy.html" lang="es" onclick="try{localStorage.setItem('ptap-lang','es')}catch(e){}">Español</a></p>
+    <p>P.Tap は医療機器ではありません。予測は目安であり、避妊には使用できません。</p>
+    <p>© 2026 P.Tap 開発者. Apple、iPhone、Apple Watch は Apple Inc. の商標です。</p>
+  </div>
+</footer>
+</body>
+</html>

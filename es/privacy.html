@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad — P.Tap</title>
+  <meta name="description" content="Cómo trata P.Tap tu información: no recoge datos, no usa internet y todo se queda en tu dispositivo.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Política de privacidad — P.Tap">
+  <meta property="og:description" content="Cómo trata P.Tap tu información: no recoge datos, no usa internet y todo se queda en tu dispositivo.">
+  <meta property="og:image" content="https://tennew.github.io/ptap-site/assets/icon.png">
+  <link rel="canonical" href="https://tennew.github.io/ptap-site/es/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://tennew.github.io/ptap-site/privacy.html">
+  <link rel="alternate" hreflang="ja" href="https://tennew.github.io/ptap-site/ja/privacy.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tennew.github.io/ptap-site/zh-Hans/privacy.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tennew.github.io/ptap-site/zh-Hant/privacy.html">
+  <link rel="alternate" hreflang="ko" href="https://tennew.github.io/ptap-site/ko/privacy.html">
+  <link rel="alternate" hreflang="es" href="https://tennew.github.io/ptap-site/es/privacy.html">
+  <link rel="icon" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="../es/index.html"><img src="../assets/icon.png" alt="" width="32" height="32">P.Tap</a>
+    <nav class="nav"><a href="../es/index.html">Inicio</a><a href="../es/privacy.html" aria-current="page">Privacidad</a><a href="../es/support.html">Soporte</a><a href="../es/terms.html">Términos</a></nav>
+    <label class="lang"><span class="sr">Idioma</span>
+      <select onchange="try{localStorage.setItem('ptap-lang',this.options[this.selectedIndex].lang)}catch(e){};location.href=this.value"><option value="../privacy.html" lang="en">English</option><option value="../ja/privacy.html" lang="ja">日本語</option><option value="../zh-Hans/privacy.html" lang="zh-Hans">简体中文</option><option value="../zh-Hant/privacy.html" lang="zh-Hant">繁體中文</option><option value="../ko/privacy.html" lang="ko">한국어</option><option value="../es/privacy.html" selected lang="es">Español</option></select>
+    </label>
+  </div>
+</header>
+<main class="wrap">
+<article class="doc">
+<h1>Política de privacidad</h1>
+<p class="updated">Fecha de entrada en vigor: 2026-12-08</p>
+<p class="lead">Esta política explica qué hace con tu información P.Tap (“la app”), desarrollada por el desarrollador de P.Tap (“el desarrollador”). Está redactada a partir del código fuente y el funcionamiento reales de la app. <strong>En resumen: el desarrollador no recoge ningún dato. Tus registros se quedan en tus propios dispositivos.</strong></p>
+<section><h2>1. Resumen</h2><ul>
+<li>Sin cuenta ni inicio de sesión.</li>
+<li>Sin anuncios, analíticas, rastreo ni SDK de terceros.</li>
+<li>La app no realiza ninguna conexión de red y no tiene servidor. El desarrollador no puede ver tus registros.</li>
+<li>La etiqueta de privacidad en el App Store es “Datos no recopilados”.</li>
+</ul></section>
+<section><h2>2. Qué guarda la app en tu dispositivo</h2><p>Solo la información que tú introduces:</p>
+<ul>
+<li><strong>Registros de la regla:</strong> fechas, cantidad, nivel de dolor y notas.</li>
+<li><strong>Registros de la píldora:</strong> fechas, si tomaste la píldora y a qué hora, sangrado y los descansos que marques.</li>
+<li><strong>Ánimo y cuerpo:</strong> los estados de ánimo y síntomas que elijas para un día.</li>
+<li><strong>Ajustes:</strong> qué registras, duración media del ciclo y de la regla, pauta y fecha de inicio de la píldora, hora y activación de los recordatorios, e idioma.</li>
+</ul>
+<p>Todo se guarda en el almacenamiento propio de la app en tu iPhone (una base de datos local dentro de un contenedor de App Group al que solo acceden P.Tap y sus widgets). Otras apps no pueden leerlo.</p></section>
+<section><h2>3. Widgets y Apple Watch</h2><p>Los widgets leen esos mismos datos locales para mostrar tu estado, y el widget de la píldora puede registrar una toma.</p>
+<p>Si usas la app de Apple Watch, tu iPhone envía a tu Apple Watch enlazado un breve resumen de tu pauta de píldora (hoy y los 7 días siguientes) mediante el framework WatchConnectivity de Apple, directamente entre tus dispositivos. El reloj guarda ese resumen y los toques que el iPhone aún no haya confirmado. Los registros de la regla, las notas y los datos de ánimo no se envían al reloj.</p></section>
+<section><h2>4. Permisos</h2><p>El único permiso que solicita P.Tap es el de <strong>notificaciones</strong>, durante la configuración inicial, y es opcional. Se usa solo para recordatorios programados en tu dispositivo: la hora de la píldora, avisos de seguimiento, el inicio del descanso y el día de reanudación, y 2 días antes de la regla prevista.</p>
+<p>Según tus ajustes de iOS, el texto de la notificación (por ejemplo, “Hora de tu píldora” o “Tu regla llegará pronto”) puede aparecer en la pantalla de bloqueo o en el Apple Watch. Puedes ocultar las previsualizaciones o desactivar las notificaciones en Ajustes de iOS → Notificaciones → P.Tap.</p>
+<p>P.Tap no solicita acceso a Salud, ubicación, cámara, fotos, micrófono, contactos, Bluetooth, iCloud ni rastreo (Transparencia del rastreo de apps).</p></section>
+<section><h2>5. Sin red y sin terceros</h2><p>La app no contiene código de red ni bibliotecas de terceros. Solo usa frameworks del sistema de Apple (como SwiftUI, SwiftData, WidgetKit, App Intents, UserNotifications y WatchConnectivity). Nada de lo que introduces se vende, se comparte ni se usa con fines publicitarios.</p>
+<p>Si has activado “Compartir con desarrolladores de apps” en Ajustes de iOS → Privacidad y seguridad → Análisis y mejoras, Apple puede facilitar al desarrollador informes de fallos y estadísticas de uso anónimos. Esto depende de Apple y de tus ajustes, no de la app, y no incluye tus registros.</p></section>
+<section><h2>6. Exportar tus registros</h2><p>Ajustes → Exportar datos (CSV) crea un archivo de texto con tus registros solo cuando lo tocas y lo pasa a la hoja para compartir de iOS. Tú eliges el destino (por ejemplo, Archivos, Mail o Mensajes). Una vez compartida, esa copia queda a cargo de la app o la persona que la recibe.</p></section>
+<section><h2>7. Copias de seguridad y nuevo dispositivo</h2><p>P.Tap no tiene sincronización en la nube. Como los datos de otras apps, tus registros pueden incluirse en tu copia de seguridad de iCloud o del ordenador si las tienes activadas, y restaurarse desde ellas. Esas copias las gestionan Apple y tus ajustes; el desarrollador no tiene acceso.</p></section>
+<section><h2>8. Conservación y eliminación</h2><p>Los registros permanecen en tu dispositivo hasta que los borres. Puedes borrar entradas sueltas, borrarlo todo con Ajustes → Borrar todos los datos (no se puede deshacer) o eliminar la app, lo que borra sus datos del iPhone. Al eliminar la app del Apple Watch se borra la copia del reloj.</p></section>
+<section><h2>9. Datos de salud</h2><p>Los registros menstruales y de medicación son datos de salud, una categoría especialmente protegida. Como no salen de tus dispositivos (salvo cuando tú los exportas o en tus propias copias de seguridad), el desarrollador no los recibe, almacena, trata ni comparte.</p></section>
+<section><h2>10. Menores</h2><p>P.Tap no está dirigida a menores de 13 años (o de la edad mínima que fije tu país). No recoge datos personales de nadie.</p></section>
+<section><h2>11. Tus derechos</h2><p>Normas como el RGPD te reconocen derechos de acceso, rectificación y supresión de tus datos. Como el desarrollador no conserva ninguno de tus datos, puedes ejercer estos derechos directamente en la app. Si tienes preguntas, escríbenos.</p></section>
+<section><h2>12. Cambios en esta política</h2><p>Si cambia la forma en que la app trata los datos (por ejemplo, si se añade sincronización con iCloud o con la app Salud), esta política se actualizará antes de publicar esa versión y cambiará la fecha de entrada en vigor indicada arriba.</p></section>
+<section><h2>13. Contacto</h2><p>Desarrollador: el desarrollador de P.Tap<br>Correo: <a href="mailto:greatwork2026@gmail.com">greatwork2026@gmail.com</a></p></section>
+</article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="langs"><a href="../privacy.html" lang="en" onclick="try{localStorage.setItem('ptap-lang','en')}catch(e){}">English</a> · <a href="../ja/privacy.html" lang="ja" onclick="try{localStorage.setItem('ptap-lang','ja')}catch(e){}">日本語</a> · <a href="../zh-Hans/privacy.html" lang="zh-Hans" onclick="try{localStorage.setItem('ptap-lang','zh-Hans')}catch(e){}">简体中文</a> · <a href="../zh-Hant/privacy.html" lang="zh-Hant" onclick="try{localStorage.setItem('ptap-lang','zh-Hant')}catch(e){}">繁體中文</a> · <a href="../ko/privacy.html" lang="ko" onclick="try{localStorage.setItem('ptap-lang','ko')}catch(e){}">한국어</a> · <a href="../es/privacy.html" lang="es" onclick="try{localStorage.setItem('ptap-lang','es')}catch(e){}">Español</a></p>
+    <p>P.Tap no es un producto sanitario. Las predicciones son estimaciones y no sirven como método anticonceptivo.</p>
+    <p>© 2026 el desarrollador de P.Tap. Apple, iPhone y Apple Watch son marcas comerciales de Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>

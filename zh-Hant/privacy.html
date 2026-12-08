@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隱私權政策 — P.Tap</title>
+  <meta name="description" content="P.Tap 如何處理你的資訊：不蒐集資料、不連網，所有紀錄只在你的裝置上。">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="隱私權政策 — P.Tap">
+  <meta property="og:description" content="P.Tap 如何處理你的資訊：不蒐集資料、不連網，所有紀錄只在你的裝置上。">
+  <meta property="og:image" content="https://tennew.github.io/ptap-site/assets/icon.png">
+  <link rel="canonical" href="https://tennew.github.io/ptap-site/zh-Hant/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://tennew.github.io/ptap-site/privacy.html">
+  <link rel="alternate" hreflang="ja" href="https://tennew.github.io/ptap-site/ja/privacy.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tennew.github.io/ptap-site/zh-Hans/privacy.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tennew.github.io/ptap-site/zh-Hant/privacy.html">
+  <link rel="alternate" hreflang="ko" href="https://tennew.github.io/ptap-site/ko/privacy.html">
+  <link rel="alternate" hreflang="es" href="https://tennew.github.io/ptap-site/es/privacy.html">
+  <link rel="icon" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="../zh-Hant/index.html"><img src="../assets/icon.png" alt="" width="32" height="32">P.Tap</a>
+    <nav class="nav"><a href="../zh-Hant/index.html">首頁</a><a href="../zh-Hant/privacy.html" aria-current="page">隱私權政策</a><a href="../zh-Hant/support.html">支援</a><a href="../zh-Hant/terms.html">使用條款</a></nav>
+    <label class="lang"><span class="sr">語言</span>
+      <select onchange="try{localStorage.setItem('ptap-lang',this.options[this.selectedIndex].lang)}catch(e){};location.href=this.value"><option value="../privacy.html" lang="en">English</option><option value="../ja/privacy.html" lang="ja">日本語</option><option value="../zh-Hans/privacy.html" lang="zh-Hans">简体中文</option><option value="../zh-Hant/privacy.html" selected lang="zh-Hant">繁體中文</option><option value="../ko/privacy.html" lang="ko">한국어</option><option value="../es/privacy.html" lang="es">Español</option></select>
+    </label>
+  </div>
+</header>
+<main class="wrap">
+<article class="doc">
+<h1>隱私權政策</h1>
+<p class="updated">生效日期: 2026-12-08</p>
+<p class="lead">本政策說明由 P.Tap 開發者（以下稱「開發者」）提供的 P.Tap（以下稱「本 App」）如何處理你的資訊，內容依據本 App 的實際原始碼與行為撰寫。<strong>簡而言之：開發者不蒐集任何資料，你的紀錄只保存在你自己的裝置上。</strong></p>
+<section><h2>1. 概要</h2><ul>
+<li>不需要註冊或登入帳號。</li>
+<li>沒有廣告、分析統計、追蹤，也沒有任何第三方 SDK。</li>
+<li>本 App 不進行任何網路連線，也沒有伺服器。開發者無法看到你的紀錄。</li>
+<li>App Store 隱私權標籤為「未收集資料」。</li>
+</ul></section>
+<section><h2>2. 保存在你裝置上的資訊</h2><p>只保存你自己輸入的資訊：</p>
+<ul>
+<li><strong>月經紀錄：</strong>日期、經量、疼痛程度和備註。</li>
+<li><strong>服藥紀錄：</strong>日期、是否服藥及服藥時間、出血情況，以及你標記的停藥。</li>
+<li><strong>心情與身體：</strong>你為某一天選擇的心情和症狀。</li>
+<li><strong>設定：</strong>紀錄模式、平均週期與經期天數、服藥方案與開始日期、提醒時間與開關、語言。</li>
+</ul>
+<p>這些資訊保存在你 iPhone 上本 App 專屬的儲存空間中（一個位於 App Group 容器內的本機資料庫，只有本 App 及其小工具可以存取），其他 App 無法讀取。</p></section>
+<section><h2>3. 小工具與 Apple Watch</h2><p>小工具讀取同一份本機資料來顯示狀態，服藥小工具可以直接記錄服藥。</p>
+<p>如果你使用 Apple Watch App，iPhone 會透過 Apple 的 WatchConnectivity 框架，在你自己的裝置之間直接向已配對的 Apple Watch 傳送一份服藥計畫摘要（今天及之後 7 天）。手錶會保存這份摘要，以及尚未被 iPhone 確認的點擊紀錄。月經紀錄、備註和心情資料不會傳送到手錶。</p></section>
+<section><h2>4. 系統權限</h2><p>本 App 只會請求<strong>通知</strong>權限，於首次設定時詢問，可以拒絕。通知僅用於在你裝置上本機排定的提醒：服藥時間、再次提醒、停藥開始與恢復服藥當天，以及預計月經日前 2 天。</p>
+<p>視你的 iOS 設定而定，通知內容（例如「到服藥時間了」「預計快來月經了」）可能會顯示在鎖定畫面或 Apple Watch 上。你可以在 iOS「設定」→「通知」→「P.Tap」中隱藏預覽或關閉通知。</p>
+<p>本 App 不會請求存取健康、位置、相機、照片、麥克風、聯絡人、藍牙、iCloud，也不會請求追蹤權限（App 追蹤透明度）。</p></section>
+<section><h2>5. 不連網，沒有第三方</h2><p>本 App 不包含任何網路程式碼，也不包含任何第三方函式庫，只使用 Apple 系統框架（如 SwiftUI、SwiftData、WidgetKit、App Intents、UserNotifications 和 WatchConnectivity）。你輸入的任何資訊都不會被出售、分享或用於廣告。</p>
+<p>如果你在 iOS「設定」→「隱私權與安全性」→「分析與改進功能」中開啟了「與 App 開發者共享」，Apple 可能會向開發者提供匿名的當機報告和使用統計。這由 Apple 和你的設定控制，與本 App 無關，也不包含你的紀錄內容。</p></section>
+<section><h2>6. 匯出紀錄</h2><p>「設定」→「匯出記錄（CSV）」只會在你點擊時產生一份紀錄的文字檔，並交給 iOS 分享面板。傳送到哪裡（如「檔案」、郵件、訊息）由你決定。分享出去的副本由接收它的 App 或個人處理。</p></section>
+<section><h2>7. 備份與更換裝置</h2><p>本 App 沒有雲端同步。與其他 App 的資料一樣，如果你開啟了 iCloud 備份或電腦備份，你的紀錄可能會包含在備份中並隨之回復。備份由 Apple 和你的設定管理，開發者無法存取。</p></section>
+<section><h2>8. 保存期限與刪除</h2><p>紀錄會一直保存在你的裝置上，直到你刪除為止。你可以刪除單筆紀錄，在「設定」→「刪除所有資料」中刪除全部紀錄（無法復原），或者刪除本 App——這會同時刪除 iPhone 上的資料。刪除 Apple Watch App 會刪除手錶上的副本。</p></section>
+<section><h2>9. 健康資訊</h2><p>月經和服藥紀錄屬於敏感的健康資訊。由於這些資訊不會離開你的裝置（你主動匯出或你自己的備份除外），開發者不會接收、儲存、處理或分享它們。</p></section>
+<section><h2>10. 兒童</h2><p>本 App 不以 13 歲以下（或你所在國家／地區規定年齡以下）的兒童為對象，也不會向任何人蒐集個人資料。</p></section>
+<section><h2>11. 你的權利</h2><p>個人資料保護法、GDPR 等法律賦予你查詢、更正和刪除個人資料等權利。由於開發者不持有你的任何資料，你可以直接在本 App 中行使這些權利。如有疑問，請透過下方方式聯絡。</p></section>
+<section><h2>12. 政策變更</h2><p>如果本 App 處理資料的方式有所變更（例如加入 iCloud 同步或「健康」App 連結），我們會在該版本發布前更新本政策，並修改上方的生效日期。</p></section>
+<section><h2>13. 聯絡方式</h2><p>開發者：P.Tap 開發者<br>電子郵件：<a href="mailto:greatwork2026@gmail.com">greatwork2026@gmail.com</a></p></section>
+</article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="langs"><a href="../privacy.html" lang="en" onclick="try{localStorage.setItem('ptap-lang','en')}catch(e){}">English</a> · <a href="../ja/privacy.html" lang="ja" onclick="try{localStorage.setItem('ptap-lang','ja')}catch(e){}">日本語</a> · <a href="../zh-Hans/privacy.html" lang="zh-Hans" onclick="try{localStorage.setItem('ptap-lang','zh-Hans')}catch(e){}">简体中文</a> · <a href="../zh-Hant/privacy.html" lang="zh-Hant" onclick="try{localStorage.setItem('ptap-lang','zh-Hant')}catch(e){}">繁體中文</a> · <a href="../ko/privacy.html" lang="ko" onclick="try{localStorage.setItem('ptap-lang','ko')}catch(e){}">한국어</a> · <a href="../es/privacy.html" lang="es" onclick="try{localStorage.setItem('ptap-lang','es')}catch(e){}">Español</a></p>
+    <p>P.Tap 不是醫療器材。預測僅供參考，不能用於避孕。</p>
+    <p>© 2026 P.Tap 開發者. Apple、iPhone 與 Apple Watch 是 Apple Inc. 的商標。</p>
+  </div>
+</footer>
+</body>
+</html>
