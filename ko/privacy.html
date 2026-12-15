@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>개인정보 처리방침 — P.Tap</title>
-  <meta name="description" content="P.Tap의 정보 처리 방식: 데이터 수집 없음, 네트워크 없음, 모든 기록은 내 기기에만.">
+  <meta name="description" content="P.Tap의 정보 처리 방식: 개발자의 데이터 수집 없음, 계정 없음, 기록은 내 기기에 저장.">
   <meta name="color-scheme" content="light dark">
   <meta property="og:title" content="개인정보 처리방침 — P.Tap">
-  <meta property="og:description" content="P.Tap의 정보 처리 방식: 데이터 수집 없음, 네트워크 없음, 모든 기록은 내 기기에만.">
+  <meta property="og:description" content="P.Tap의 정보 처리 방식: 개발자의 데이터 수집 없음, 계정 없음, 기록은 내 기기에 저장.">
   <meta property="og:image" content="https://tennew.github.io/ptap-site/assets/icon.png">
   <link rel="canonical" href="https://tennew.github.io/ptap-site/ko/privacy.html">
   <link rel="alternate" hreflang="en" href="https://tennew.github.io/ptap-site/privacy.html">
@@ -33,12 +33,12 @@
 <main class="wrap">
 <article class="doc">
 <h1>개인정보 처리방침</h1>
-<p class="updated">시행일: 2026-12-08</p>
-<p class="lead">이 방침은 P.Tap 개발자(이하 ‘개발자’)가 제공하는 P.Tap(이하 ‘앱’)이 정보를 어떻게 다루는지 앱의 실제 소스 코드와 동작을 바탕으로 설명합니다. <strong>요약: 개발자는 어떠한 데이터도 수집하지 않습니다. 기록은 사용자 본인의 기기에만 있습니다.</strong></p>
+<p class="updated">시행일: 2026-12-15</p>
+<p class="lead">이 방침은 Tianyu Li(이하 ‘개발자’)가 제공하는 P.Tap(이하 ‘앱’)이 정보를 어떻게 다루는지 앱의 실제 소스 코드와 동작을 바탕으로 설명합니다. <strong>요약: 개발자는 어떠한 데이터도 수집하지 않습니다. 기록은 사용자 본인의 기기에 있으며, 파트너 공유를 선택한 경우에만 iCloud를 거칩니다.</strong></p>
 <section><h2>1. 요약</h2><ul>
 <li>계정 가입이나 로그인이 없습니다.</li>
 <li>광고, 분석, 추적, 서드파티 SDK가 없습니다.</li>
-<li>앱은 네트워크에 연결하지 않으며 서버도 없습니다. 개발자는 사용자의 기록을 볼 수 없습니다.</li>
+<li>개발자는 서버를 운영하지 않으며 사용자의 기록을 볼 수 없습니다. 네트워크를 사용하는 것은 선택 사항인 iCloud 파트너 공유를 사용할 때뿐입니다(제4항).</li>
 <li>App Store 개인정보 보호 라벨은 ‘데이터가 수집되지 않음’입니다.</li>
 </ul></section>
 <section><h2>2. 기기에 저장되는 정보</h2><p>사용자가 직접 입력한 정보만 저장됩니다.</p>
@@ -51,26 +51,34 @@
 <p>이 정보는 iPhone에서 앱 전용 저장 공간(앱과 앱의 위젯만 접근할 수 있는 App Group 컨테이너 안의 기기 내 데이터베이스)에 저장되며, 다른 앱은 읽을 수 없습니다.</p></section>
 <section><h2>3. 위젯과 Apple Watch</h2><p>위젯은 같은 기기 내 데이터를 읽어 상태를 표시하며, 복약 위젯에서 바로 복약을 기록할 수 있습니다.</p>
 <p>Apple Watch 앱을 사용하는 경우, iPhone은 Apple의 WatchConnectivity 프레임워크를 통해 사용자의 기기 간에 직접, 페어링된 Apple Watch로 복약 계획 요약(오늘과 이후 7일)을 보냅니다. Apple Watch는 이 요약과 아직 iPhone에서 확인되지 않은 탭 기록을 저장합니다. 생리 기록, 메모, 기분 데이터는 Apple Watch로 보내지 않습니다.</p></section>
-<section><h2>4. 권한</h2><p>앱이 요청하는 권한은 <strong>알림</strong>뿐이며, 처음 설정할 때 묻고 거부할 수 있습니다. 알림은 기기에서 예약되는 알림(복약 시각, 재알림, 휴약 시작일과 복용 재개일, 생리 예정일 2일 전)에만 사용됩니다.</p>
+<section><h2>4. 파트너 공유(선택)</h2><p>파트너 공유는 기본적으로 꺼져 있습니다. ‘설정 → 파트너 초대’를 선택하면 앱은 Apple의 iCloud(CloudKit)를 통해 초대한 사람에게 읽기 전용 요약을 공유합니다. 개발자는 서버를 운영하지 않으며, 데이터는 사용자의 iCloud 계정과 초대받은 사람의 iCloud 계정만 거칩니다.</p>
+<ul>
+<li><strong>공유되는 내용:</strong> 최근 생리 날짜, 평균 주기와 생리 기간, 최근 7일 동안 기록한 기분·증상·통증 정도. 메모와 양은 공유되지 않습니다.</li>
+<li><strong>보호 방법:</strong> 요약은 사용자의 비공개 iCloud 공간에 암호화된 필드로 저장됩니다. 사용자와 초대받은 사람만 열 수 있으며 개발자는 볼 수 없습니다.</li>
+<li><strong>알림:</strong> 변경 사항을 저장하면 상대방 기기에 Apple 푸시 서비스를 통해 알림이 갈 수 있습니다.</li>
+<li><strong>사용자의 통제:</strong> 설정에서 언제든 공유를 중지할 수 있으며, 중지하면 상대방은 더 이상 업데이트를 받지 않습니다. 상대방도 언제든 보기를 중단할 수 있습니다.</li>
+</ul>
+<p>두 사람 모두 iCloud에 로그인해 있어야 합니다. iCloud에 저장된 데이터에는 Apple의 약관과 개인정보 처리방침이 적용됩니다.</p></section>
+<section><h2>5. 권한</h2><p>앱이 요청하는 권한은 <strong>알림</strong>뿐이며, 처음 설정할 때 묻고 거부할 수 있습니다. 알림은 기기에서 예약되는 알림(복약 시각, 재알림, 휴약 시작일과 복용 재개일, 생리 예정일 2일 전)에만 사용됩니다.</p>
 <p>iOS 설정에 따라 알림 문구(예: ‘약 먹을 시간이에요’, ‘곧 생리 예정이에요’)가 잠금 화면이나 Apple Watch에 표시될 수 있습니다. iOS 설정 → 알림 → P.Tap에서 미리보기를 숨기거나 알림을 끌 수 있습니다.</p>
-<p>건강, 위치, 카메라, 사진, 마이크, 연락처, Bluetooth, iCloud, 추적(앱 추적 투명성) 권한은 요청하지 않습니다.</p></section>
-<section><h2>5. 네트워크 없음, 제3자 없음</h2><p>앱에는 네트워크 코드나 서드파티 라이브러리가 없습니다. Apple 시스템 프레임워크(SwiftUI, SwiftData, WidgetKit, App Intents, UserNotifications, WatchConnectivity 등)만 사용합니다. 입력한 정보는 판매·공유되거나 광고에 사용되지 않습니다.</p>
+<p>건강, 위치, 카메라, 사진, 마이크, 연락처, Bluetooth, 추적(앱 추적 투명성) 권한은 요청하지 않습니다. iCloud는 파트너 공유를 켠 경우에만 사용합니다(제4항).</p></section>
+<section><h2>6. 개발자 서버 없음, 제3자 없음</h2><p>개발자가 운영하는 서버도, 서드파티 라이브러리도 없습니다. 네트워크를 사용하는 것은 제4항의 선택적 파트너 공유에서 Apple iCloud를 이용할 때뿐입니다. Apple 시스템 프레임워크(SwiftUI, SwiftData, WidgetKit, App Intents, UserNotifications, WatchConnectivity, CloudKit 등)만 사용합니다. 입력한 정보는 판매·공유되거나 광고에 사용되지 않습니다.</p>
 <p>iOS 설정 → 개인정보 보호 및 보안 → 분석 및 향상에서 ‘앱 개발자와 공유’를 켠 경우, Apple이 개발자에게 익명의 충돌 보고서와 사용 통계를 제공할 수 있습니다. 이는 Apple과 사용자의 설정에 따른 것이며 앱의 기능이 아니고, 기록 내용은 포함되지 않습니다.</p></section>
-<section><h2>6. 기록 내보내기</h2><p>설정 → 데이터 내보내기(CSV)는 사용자가 탭할 때에만 기록을 담은 텍스트 파일을 만들어 iOS 공유 시트로 전달합니다. 보낼 곳(파일, 메일, 메시지 등)은 사용자가 선택합니다. 공유된 사본은 받는 앱이나 사람이 관리하게 됩니다.</p></section>
-<section><h2>7. 백업과 기기 변경</h2><p>앱에는 클라우드 동기화가 없습니다. 다른 앱 데이터와 마찬가지로, iCloud 백업이나 컴퓨터 백업을 켜 둔 경우 기록이 백업에 포함되어 복원될 수 있습니다. 백업은 Apple과 사용자의 설정에 따라 관리되며 개발자는 접근할 수 없습니다.</p></section>
-<section><h2>8. 보관과 삭제</h2><p>기록은 사용자가 삭제할 때까지 기기에 남습니다. 개별 기록을 삭제하거나, 설정 → 모든 데이터 삭제(되돌릴 수 없음)로 전체를 삭제하거나, 앱을 삭제하면 iPhone의 데이터도 삭제됩니다. Apple Watch 앱을 삭제하면 워치의 사본도 삭제됩니다.</p></section>
-<section><h2>9. 건강 정보</h2><p>생리와 복약 기록은 민감한 건강 정보입니다. 이 정보는 사용자의 기기 밖으로 나가지 않으므로(사용자가 직접 내보내거나 사용자 본인의 백업은 제외), 개발자는 이를 받거나 저장·처리·공유하지 않습니다.</p></section>
-<section><h2>10. 아동</h2><p>앱은 만 14세 미만(또는 거주 국가에서 정한 연령 미만)의 아동을 대상으로 하지 않으며, 누구로부터도 개인정보를 수집하지 않습니다.</p></section>
-<section><h2>11. 이용자의 권리</h2><p>개인정보 보호법, GDPR 등 법령은 개인정보의 열람·정정·삭제 등의 권리를 보장합니다. 개발자는 사용자의 데이터를 보유하지 않으므로 이러한 권리는 앱 안에서 직접 행사할 수 있습니다. 궁금한 점은 아래로 문의해 주세요.</p></section>
-<section><h2>12. 방침 변경</h2><p>데이터 처리 방식이 바뀌는 경우(예: iCloud 동기화나 건강 앱 연동 추가) 해당 버전 출시 전에 이 방침을 갱신하고 위의 시행일을 변경합니다.</p></section>
-<section><h2>13. 연락처</h2><p>개발자: P.Tap 개발자<br>이메일: <a href="mailto:greatwork2026@gmail.com">greatwork2026@gmail.com</a></p></section>
+<section><h2>7. 기록 내보내기</h2><p>설정 → 데이터 내보내기(CSV)는 사용자가 탭할 때에만 기록을 담은 텍스트 파일을 만들어 iOS 공유 시트로 전달합니다. 보낼 곳(파일, 메일, 메시지 등)은 사용자가 선택합니다. 공유된 사본은 받는 앱이나 사람이 관리하게 됩니다.</p></section>
+<section><h2>8. 백업과 기기 변경</h2><p>앱은 기록을 클라우드에 동기화하지 않습니다(제4항의 선택적 파트너용 요약 제외). 다른 앱 데이터와 마찬가지로, iCloud 백업이나 컴퓨터 백업을 켜 둔 경우 기록이 백업에 포함되어 복원될 수 있습니다. 백업은 Apple과 사용자의 설정에 따라 관리되며 개발자는 접근할 수 없습니다.</p></section>
+<section><h2>9. 보관과 삭제</h2><p>기록은 사용자가 삭제할 때까지 기기에 남습니다. 개별 기록을 삭제하거나, 설정 → 모든 데이터 삭제(되돌릴 수 없음)로 전체를 삭제하거나, 앱을 삭제하면 iPhone의 데이터도 삭제됩니다. Apple Watch 앱을 삭제하면 워치의 사본도 삭제됩니다.</p></section>
+<section><h2>10. 건강 정보</h2><p>생리와 복약 기록은 민감한 건강 정보입니다. 이 정보는 사용자의 기기 밖으로 나가지 않으므로(사용자가 직접 내보내거나 사용자 본인의 백업, 사용자가 관리하는 파트너 공유는 제외), 개발자는 이를 받거나 저장·처리·공유하지 않습니다.</p></section>
+<section><h2>11. 아동</h2><p>앱은 만 14세 미만(또는 거주 국가에서 정한 연령 미만)의 아동을 대상으로 하지 않으며, 누구로부터도 개인정보를 수집하지 않습니다.</p></section>
+<section><h2>12. 이용자의 권리</h2><p>개인정보 보호법, GDPR 등 법령은 개인정보의 열람·정정·삭제 등의 권리를 보장합니다. 개발자는 사용자의 데이터를 보유하지 않으므로 이러한 권리는 앱 안에서 직접 행사할 수 있습니다. 궁금한 점은 아래로 문의해 주세요.</p></section>
+<section><h2>13. 방침 변경</h2><p>데이터 처리 방식이 바뀌는 경우(예: iCloud 동기화나 건강 앱 연동 추가) 해당 버전 출시 전에 이 방침을 갱신하고 위의 시행일을 변경합니다.</p></section>
+<section><h2>14. 연락처</h2><p>개발자: Tianyu Li<br>이메일: <a href="mailto:greatwork2026@gmail.com">greatwork2026@gmail.com</a></p></section>
 </article>
 </main>
 <footer class="foot">
   <div class="wrap">
     <p class="langs"><a href="../privacy.html" lang="en" onclick="try{localStorage.setItem('ptap-lang','en')}catch(e){}">English</a> · <a href="../ja/privacy.html" lang="ja" onclick="try{localStorage.setItem('ptap-lang','ja')}catch(e){}">日本語</a> · <a href="../zh-Hans/privacy.html" lang="zh-Hans" onclick="try{localStorage.setItem('ptap-lang','zh-Hans')}catch(e){}">简体中文</a> · <a href="../zh-Hant/privacy.html" lang="zh-Hant" onclick="try{localStorage.setItem('ptap-lang','zh-Hant')}catch(e){}">繁體中文</a> · <a href="../ko/privacy.html" lang="ko" onclick="try{localStorage.setItem('ptap-lang','ko')}catch(e){}">한국어</a> · <a href="../es/privacy.html" lang="es" onclick="try{localStorage.setItem('ptap-lang','es')}catch(e){}">Español</a></p>
     <p>P.Tap은 의료기기가 아닙니다. 예측은 참고용이며 피임 목적으로 사용할 수 없습니다.</p>
-    <p>© 2026 P.Tap 개발자. Apple, iPhone, Apple Watch는 Apple Inc.의 상표입니다.</p>
+    <p>© 2026 Tianyu Li. Apple, iPhone, Apple Watch는 Apple Inc.의 상표입니다.</p>
   </div>
 </footer>
 </body>

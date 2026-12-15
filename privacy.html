@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — P.Tap</title>
-  <meta name="description" content="How P.Tap handles your information: no data collected, no network, everything stays on your device.">
+  <meta name="description" content="How P.Tap handles your information: no data collected by the developer, no account, records stay on your device.">
   <meta name="color-scheme" content="light dark">
   <meta property="og:title" content="Privacy Policy — P.Tap">
-  <meta property="og:description" content="How P.Tap handles your information: no data collected, no network, everything stays on your device.">
+  <meta property="og:description" content="How P.Tap handles your information: no data collected by the developer, no account, records stay on your device.">
   <meta property="og:image" content="https://tennew.github.io/ptap-site/assets/icon.png">
   <link rel="canonical" href="https://tennew.github.io/ptap-site/privacy.html">
   <link rel="alternate" hreflang="en" href="https://tennew.github.io/ptap-site/privacy.html">
@@ -33,12 +33,12 @@
 <main class="wrap">
 <article class="doc">
 <h1>Privacy Policy</h1>
-<p class="updated">Effective date: 2026-12-08</p>
-<p class="lead">This policy explains what P.Tap (“the app”), developed by the P.Tap developer, does with your information. It is written from the app's actual source code and behavior. <strong>In short: the developer does not collect any data. Your records stay on your own devices.</strong></p>
+<p class="updated">Effective date: 2026-12-15</p>
+<p class="lead">This policy explains what P.Tap (“the app”), developed by Tianyu Li, does with your information. It is written from the app's actual source code and behavior. <strong>In short: the developer does not collect any data. Your records stay on your own devices; they go through your iCloud only if you choose to share with a partner.</strong></p>
 <section><h2>1. Summary</h2><ul>
 <li>No account or sign-in.</li>
 <li>No ads, analytics, tracking or third-party SDKs.</li>
-<li>The app makes no network connections and has no server. The developer cannot see your records.</li>
+<li>The developer runs no server and cannot see your records. The only network use is the optional iCloud partner sharing (section 4).</li>
 <li>Our App Store privacy label is “Data Not Collected”.</li>
 </ul></section>
 <section><h2>2. What the app stores on your device</h2><p>Only the information you enter:</p>
@@ -51,26 +51,34 @@
 <p>This is stored in the app's own storage on your iPhone (an on-device database in an App Group container that only P.Tap and its own widgets can access). Other apps cannot read it.</p></section>
 <section><h2>3. Widgets and Apple Watch</h2><p>The widgets read the same on-device data to show your status, and the pill widget can log a pill.</p>
 <p>If you use the Apple Watch app, your iPhone sends your paired Apple Watch a short summary of your pill plan (today and the next 7 days) using Apple's WatchConnectivity framework, directly between your own devices. The watch keeps that summary and any taps not yet confirmed by your iPhone. Period records, notes and mood data are not sent to the watch.</p></section>
-<section><h2>4. Permissions</h2><p>The only permission P.Tap asks for is <strong>Notifications</strong>, during setup, and it is optional. It is used only for reminders scheduled on your device: pill time, follow-up reminders, break start and restart days, and 2 days before your expected period.</p>
+<section><h2>4. Partner sharing (optional)</h2><p>Partner sharing is off by default. If you choose Settings → Invite partner, P.Tap uses Apple's iCloud (CloudKit) to share a read-only summary with the person you invite. The developer runs no server; the data goes through your iCloud account and the invited person's iCloud account.</p>
+<ul>
+<li><strong>What is shared:</strong> the dates of your recent periods, your average cycle and period length, and the moods, symptoms and pain level you reported in the last 7 days. Notes and flow are never shared.</li>
+<li><strong>How it is protected:</strong> the summary is stored in your private iCloud space in an encrypted field. Only you and the person you invite can open it. The developer cannot see it.</li>
+<li><strong>Notifications:</strong> when you save a change, the partner's device may receive a notification through Apple's push service.</li>
+<li><strong>Your control:</strong> you can stop sharing at any time in Settings, after which the partner no longer receives updates. The partner can also stop viewing at any time.</li>
+</ul>
+<p>Both people need to be signed in to iCloud. Apple's terms and privacy policy apply to data stored in iCloud.</p></section>
+<section><h2>5. Permissions</h2><p>The only permission P.Tap asks for is <strong>Notifications</strong>, during setup, and it is optional. It is used only for reminders scheduled on your device: pill time, follow-up reminders, break start and restart days, and 2 days before your expected period.</p>
 <p>Depending on your iOS settings, notification text (for example “Time for your pill” or “Your period is coming soon”) can appear on your Lock Screen or Apple Watch. You can hide previews or turn notifications off in iOS Settings → Notifications → P.Tap.</p>
-<p>P.Tap does not request access to Health, location, camera, photos, microphone, contacts, Bluetooth, iCloud, or tracking (App Tracking Transparency).</p></section>
-<section><h2>5. No network, no third parties</h2><p>The app contains no networking code and no third-party libraries. It uses only Apple system frameworks (such as SwiftUI, SwiftData, WidgetKit, App Intents, UserNotifications and WatchConnectivity). Nothing you enter is sold, shared, or used for advertising.</p>
+<p>P.Tap does not request access to Health, location, camera, photos, microphone, contacts, Bluetooth, or tracking (App Tracking Transparency). iCloud is used only if you turn on partner sharing (section 4).</p></section>
+<section><h2>6. No developer server, no third parties</h2><p>The app has no server run by the developer and no third-party libraries. Its only network use is Apple's iCloud for the optional partner sharing in section 4. It uses only Apple system frameworks (such as SwiftUI, SwiftData, WidgetKit, App Intents, UserNotifications, WatchConnectivity and CloudKit). Nothing you enter is sold, shared, or used for advertising.</p>
 <p>If you have turned on “Share with App Developers” in iOS Settings → Privacy &amp; Security → Analytics &amp; Improvements, Apple may provide the developer with anonymous crash reports and usage statistics. This is controlled by Apple and your settings, not by the app, and does not include your records.</p></section>
-<section><h2>6. Exporting your records</h2><p>Settings → Export data (CSV) creates a text file of your records only when you tap it and passes it to the iOS share sheet. You choose where it goes (for example Files, Mail or Messages). Once shared, that copy is handled by the app or person you sent it to.</p></section>
-<section><h2>7. Backups and new devices</h2><p>P.Tap has no cloud sync. Like other app data, your records may be included in your iCloud Backup or computer backup if you have turned these on, and restored from them. Backups are handled by Apple and your settings; the developer has no access to them.</p></section>
-<section><h2>8. Keeping and deleting data</h2><p>Records stay on your device until you remove them. You can delete single entries, delete everything with Settings → Delete all data (this cannot be undone), or delete the app, which removes its data from your iPhone. Deleting the Apple Watch app removes the watch's copy.</p></section>
-<section><h2>9. Health information</h2><p>Menstrual and medication records are sensitive health information. Because they never leave your devices (except when you export them or through your own backups), the developer does not receive, store, process or share them.</p></section>
-<section><h2>10. Children</h2><p>P.Tap is not directed at children under 13 (or the minimum age in your country). It collects no personal data from anyone.</p></section>
-<section><h2>11. Your rights</h2><p>Privacy laws such as the GDPR, CCPA, PIPL, APPI and PIPA give you rights to access, correct and delete your data. Since the developer holds none of your data, you can exercise these rights directly in the app. If you have questions, contact us below.</p></section>
-<section><h2>12. Changes to this policy</h2><p>If the app's handling of data changes (for example, if iCloud sync or Apple Health support is added), this policy will be updated before that version is released, and the effective date above will change.</p></section>
-<section><h2>13. Contact</h2><p>Developer: the P.Tap developer<br>Email: <a href="mailto:greatwork2026@gmail.com">greatwork2026@gmail.com</a></p></section>
+<section><h2>7. Exporting your records</h2><p>Settings → Export data (CSV) creates a text file of your records only when you tap it and passes it to the iOS share sheet. You choose where it goes (for example Files, Mail or Messages). Once shared, that copy is handled by the app or person you sent it to.</p></section>
+<section><h2>8. Backups and new devices</h2><p>P.Tap does not sync your records to the cloud (apart from the optional partner summary in section 4). Like other app data, your records may be included in your iCloud Backup or computer backup if you have turned these on, and restored from them. Backups are handled by Apple and your settings; the developer has no access to them.</p></section>
+<section><h2>9. Keeping and deleting data</h2><p>Records stay on your device until you remove them. You can delete single entries, delete everything with Settings → Delete all data (this cannot be undone), or delete the app, which removes its data from your iPhone. Deleting the Apple Watch app removes the watch's copy.</p></section>
+<section><h2>10. Health information</h2><p>Menstrual and medication records are sensitive health information. Because they never leave your devices (except when you export them, through your own backups, or through partner sharing, which you control), the developer does not receive, store, process or share them.</p></section>
+<section><h2>11. Children</h2><p>P.Tap is not directed at children under 13 (or the minimum age in your country). It collects no personal data from anyone.</p></section>
+<section><h2>12. Your rights</h2><p>Privacy laws such as the GDPR, CCPA, PIPL, APPI and PIPA give you rights to access, correct and delete your data. Since the developer holds none of your data, you can exercise these rights directly in the app. If you have questions, contact us below.</p></section>
+<section><h2>13. Changes to this policy</h2><p>If the app's handling of data changes (for example, if iCloud sync or Apple Health support is added), this policy will be updated before that version is released, and the effective date above will change.</p></section>
+<section><h2>14. Contact</h2><p>Developer: Tianyu Li<br>Email: <a href="mailto:greatwork2026@gmail.com">greatwork2026@gmail.com</a></p></section>
 </article>
 </main>
 <footer class="foot">
   <div class="wrap">
     <p class="langs"><a href="privacy.html" lang="en" onclick="try{localStorage.setItem('ptap-lang','en')}catch(e){}">English</a> · <a href="ja/privacy.html" lang="ja" onclick="try{localStorage.setItem('ptap-lang','ja')}catch(e){}">日本語</a> · <a href="zh-Hans/privacy.html" lang="zh-Hans" onclick="try{localStorage.setItem('ptap-lang','zh-Hans')}catch(e){}">简体中文</a> · <a href="zh-Hant/privacy.html" lang="zh-Hant" onclick="try{localStorage.setItem('ptap-lang','zh-Hant')}catch(e){}">繁體中文</a> · <a href="ko/privacy.html" lang="ko" onclick="try{localStorage.setItem('ptap-lang','ko')}catch(e){}">한국어</a> · <a href="es/privacy.html" lang="es" onclick="try{localStorage.setItem('ptap-lang','es')}catch(e){}">Español</a></p>
     <p>P.Tap is not a medical device. Predictions are estimates and cannot be used for contraception.</p>
-    <p>© 2026 the P.Tap developer. Apple, iPhone and Apple Watch are trademarks of Apple Inc.</p>
+    <p>© 2026 Tianyu Li. Apple, iPhone and Apple Watch are trademarks of Apple Inc.</p>
   </div>
 </footer>
 </body>
